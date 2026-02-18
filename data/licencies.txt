@@ -1,0 +1,2 @@
+a:7:{s:14:"numero_licence";i:423135;s:3:"nom";s:3:"ARI";s:6:"prenom";s:3:"abi";s:15:"annee_naissance";s:4:"2006";s:3:"age";i:20;s:9:"categorie";s:6:"Senior";s:16:"date_inscription";s:10:"18/02/2026";}
+a:7:{s:14:"numero_licence";i:185693;s:3:"nom";s:2:"OE";s:6:"prenom";s:2:"oe";s:15:"annee_naissance";s:4:"1990";s:3:"age";i:36;s:9:"categorie";s:6:"Senior";s:16:"date_inscription";s:10:"18/02/2026";}
